@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Lumina Vault</string>
+    <string name="app_tagline">Mobile &amp; Desktop Media Vault</string>
+    <string name="auth_title">Lumina Vault</string>
+    <string name="auth_subtitle">Store device photos &amp; videos locally, and keep encrypted cloud previews synced to your email login across mobile and desktop.</string>
+    <string name="sign_in_google">Continue with Google Email</string>
+    <string name="sign_out">Sign out</string>
+    <string name="import_media">Import Photos &amp; Videos</string>
+    <string name="import_desktop_files">Browse Device Files</string>
+    <string name="backup_all">Back Up All Local</string>
+    <string name="nav_gallery">Gallery</string>
+    <string name="nav_albums">Albums</string>
+    <string name="nav_cloud">Cloud Backup</string>
+    <string name="nav_account">Account</string>
+    <string name="empty_vault_title">Your Vault is Ready</string>
+    <string name="empty_vault_desc">Scan your device for photos and videos or import files manually to view, organize, and back up to your email account.</string>
+    <string name="scan_device_title">Auto-Scan Device Photos &amp; Videos</string>
+    <string name="scan_device_desc">Allow Lumina Vault to automatically discover photos and videos stored on this device and add them to your gallery.</string>
+    <string name="allow_device_scan">Enable Auto-Scan</string>
+    <string name="scan_now">Scan Device</string>
+</resources>
