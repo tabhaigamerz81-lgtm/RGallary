@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "771230152064",
+    "project_id": "lumina-vault-40b5a",
+    "storage_bucket": "lumina-vault-40b5a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:771230152064:android:82bcd6dc18add937517d65",
+        "android_client_info": {
+          "package_name": "com.aistudio.luminavault.qrtxkm"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "771230152064-pd3m33um3m1imug6qgbj3alg43ajkj2p.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBH5hQXBQWsTzxDl_HhiYQs6-w7Xw29zmY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "771230152064-pd3m33um3m1imug6qgbj3alg43ajkj2p.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
